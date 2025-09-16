@@ -1,0 +1,5 @@
+{
+  "name": "Cosmic Canvas Whiteboard",
+  "description": "An interactive, space-themed whiteboard for real-time collaboration. Draw, write, add notes, and import images on an infinite cosmic canvas with undo/redo support.",
+  "requestFramePermissions": []
+}
